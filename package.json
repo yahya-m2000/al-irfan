@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "fs": "^0.0.1-security",
-    "next": "15.0.4",
+    "next": "15.0.7",
     "next-sanity": "^9.8.25",
     "path": "^0.12.7",
     "react": "^19.0.0",
